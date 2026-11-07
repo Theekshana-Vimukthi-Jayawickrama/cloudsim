@@ -1,0 +1,4 @@
+cd E:\cloudsim
+mvn "-Dmaven.repo.local=E:\cloudsim\.maven-repo" clean install
+mvn "-Dmaven.repo.local=E:\cloudsim\.maven-repo" -pl modules/cloudsim-examples exec:java "-Dexec.mainClass=org.cloudbus.cloudsim.examples.Practical01"
+
